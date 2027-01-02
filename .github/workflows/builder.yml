@@ -72,7 +72,7 @@ jobs:
 
       - name: Get information
         id: info
-        uses: home-assistant/actions/helpers/info@e3fb68ebda13d88a0d695082f471ba2c83d025fb # master
+        uses: home-assistant/actions/helpers/info@b379f2a9b424a9f96f6a40905d6c60cf5dae277b # master
         with:
           path: "./${{ matrix.addon }}"
 
